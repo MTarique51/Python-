@@ -2,7 +2,7 @@ info = {
     "key" : "Value",
     "name" : "Tarique",
     "learning" : "Coding",
-    "age" : 40,
+    "age" : 23,
     "is_audult" : True,
     "marks" : 94.4,
     "subjects" : ["Python" , "C" , "Java"]
